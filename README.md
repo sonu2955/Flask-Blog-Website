@@ -1,6 +1,10 @@
 # Flask Blog Platform ✍️
 
 Check Website Here : https://blog-website-1qnm.onrender.com/
+Admin detail :- 
+email : user@gmail.com, 
+name : User, 
+password : User@123
 
 A full-stack blog application built with Flask, SQLite, and SQLAlchemy. It allows users to create, view, edit, and delete blog posts through a Bootstrap-based web interface.
 
